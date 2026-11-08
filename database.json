@@ -2462,7 +2462,8 @@
         "note": "Par Cha Sandmael",
         "status": "On-going",
         "activity": {
-            "2026-09-25": "V 1"
+            "2026-09-25": "V 1",
+            "2026-10-12": "V 2"
         },
         "shelf": "Active"
     },
@@ -2482,7 +2483,7 @@
         "name": "Delicious in Dungeon",
         "status": "Finished",
         "activity": {},
-        "shelf": ""
+        "shelf": "Active"
     },
     {
         "format": "Manga",
@@ -2492,5 +2493,55 @@
         "status": "On-going",
         "activity": {},
         "shelf": ""
+    },
+    {
+        "format": "Story",
+        "length": "Single",
+        "category": "",
+        "name": "The Man Who Married Himself",
+        "status": "Finished",
+        "activity": {},
+        "shelf": ""
+    },
+    {
+        "format": "Manga",
+        "length": "Series",
+        "category": "",
+        "name": "Witch Hat Atelier",
+        "status": "On-going",
+        "activity": {},
+        "shelf": ""
+    },
+    {
+        "format": "Film",
+        "length": "Single",
+        "category": "",
+        "name": "<a href=\"https://www.youtube.com/watch?v=RPwn7muocAg\">Modern Warfare 4 Cutscenes</a>",
+        "status": "On-going",
+        "activity": {
+            "2026-10-26": "V 1"
+        },
+        "shelf": "Done"
+    },
+    {
+        "format": "Anime",
+        "length": "Series",
+        "category": "",
+        "name": "False Memory",
+        "note": "Pilot on YouTube + ONA",
+        "status": "Finished",
+        "activity": {},
+        "shelf": ""
+    },
+    {
+        "format": "Game",
+        "length": "Volume",
+        "category": "",
+        "name": "Sky: Children of the Light",
+        "status": "Finished",
+        "activity": {
+            "2026-11-08": "V 1"
+        },
+        "shelf": "Done"
     }
 ]
