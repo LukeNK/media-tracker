@@ -2538,10 +2538,51 @@
         "length": "Volume",
         "category": "",
         "name": "Sky: Children of the Light",
-        "status": "Finished",
+        "status": "On-going",
         "activity": {
-            "2026-11-08": "V 1"
+            "2026-11-08": "V 1",
+            "2026-11-26": "Two Embers: Part 1 Chapter 1",
+            "2026-12-01": "Two Embers: Part 1 Chapter 2",
+            "2026-12-04": "Two Embers: Part 1 Chapter 3"
         },
-        "shelf": "Done"
+        "shelf": "Active"
+    },
+    {
+        "format": "Film",
+        "length": "Series",
+        "category": "",
+        "name": "Robert Langdon",
+        "status": "On-going",
+        "activity": {
+            "2026-11-12": "Angels & Demons"
+        },
+        "shelf": ""
+    },
+    {
+        "format": "Manga",
+        "length": "Series",
+        "category": "Yuri comedy",
+        "name": "My Lovely Daughter and Her Girlfriend are Such a Cute Couple",
+        "status": "On-going",
+        "activity": {},
+        "shelf": ""
+    },
+    {
+        "format": "Manga",
+        "length": "Series",
+        "category": "Gender",
+        "name": "Daily Life of a Couple in Which the Boyfriend Became a Girl One Day",
+        "status": "On-going",
+        "activity": {},
+        "shelf": ""
+    },
+    {
+        "format": "Manga",
+        "length": "Series",
+        "category": "",
+        "name": "Tomo-chan Is A Girl",
+        "status": "Finished",
+        "activity": {},
+        "shelf": ""
     }
 ]
