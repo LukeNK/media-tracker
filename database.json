@@ -2554,7 +2554,7 @@
         "name": "Robert Langdon",
         "status": "On-going",
         "activity": {
-            "2026-11-12": "Angels & Demons"
+            "2026-01-01": "Angels & Demons"
         },
         "shelf": ""
     },
@@ -2584,5 +2584,43 @@
         "status": "Finished",
         "activity": {},
         "shelf": ""
+    },
+    {
+        "format": "Manga",
+        "length": "Volume",
+        "category": "",
+        "name": "I Am Pusheen the Cat",
+        "status": "Finished",
+        "activity": {
+            "2026-12-05": "V 1"
+        },
+        "shelf": ""
+    },
+    {
+        "format": "Manga",
+        "length": "Volume",
+        "category": "",
+        "name": "The Manga Guide to Microprocessors",
+        "status": "Finished",
+        "activity": {},
+        "shelf": "Active"
+    },
+    {
+        "format": "Manga",
+        "length": "Series",
+        "category": "",
+        "name": "OMORI",
+        "status": "On-going",
+        "activity": {},
+        "shelf": "Active"
+    },
+    {
+        "format": "Manga",
+        "length": "Series",
+        "category": "Gender",
+        "name": "Until I Love Myself: the Journey of A Nonbinary Manga Artist",
+        "status": "Finished",
+        "activity": {},
+        "shelf": "Active"
     }
 ]
