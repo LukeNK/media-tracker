@@ -2538,12 +2538,22 @@
         "length": "Volume",
         "category": "",
         "name": "Sky: Children of the Light",
+        "status": "Finished",
+        "activity": {
+            "2026-11-08": "V 1"
+        },
+        "shelf": "Done"
+    },
+    {
+        "format": "Game",
+        "length": "Volume",
+        "category": "",
+        "name": "Sky: The Two Embers",
         "status": "On-going",
         "activity": {
-            "2026-11-08": "V 1",
-            "2026-11-26": "Two Embers: Part 1 Chapter 1",
-            "2026-12-01": "Two Embers: Part 1 Chapter 2",
-            "2026-12-04": "Two Embers: Part 1 Chapter 3"
+            "2026-11-26": "Part 1 Chapter 1",
+            "2026-12-01": "Part 1 Chapter 2",
+            "2026-12-04": "Part 1 Chapter 3"
         },
         "shelf": "Active"
     },
