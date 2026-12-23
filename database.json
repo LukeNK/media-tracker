@@ -2633,5 +2633,32 @@
         "status": "Finished",
         "activity": {},
         "shelf": "Active"
+    },
+    {
+        "format": "Manga",
+        "length": "Series",
+        "category": "",
+        "name": "Yowakute Kawaii Kimi ga Suki",
+        "status": "On-going",
+        "activity": {},
+        "shelf": ""
+    },
+    {
+        "format": "Manga",
+        "length": "Single",
+        "category": "",
+        "name": "<a href=\"https://www.reddit.com/r/SkyGame/comments/ggbgg4/sky_creature_of_light_page_01/\">Sky: Creature of Light</a>",
+        "status": "Finished",
+        "activity": {},
+        "shelf": ""
+    },
+    {
+        "format": "Anime",
+        "length": "Series",
+        "category": "Comedy",
+        "name": "Grand Blue Dreaming",
+        "status": "On-going",
+        "activity": {},
+        "shelf": ""
     }
 ]
