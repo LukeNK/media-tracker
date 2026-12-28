@@ -2688,16 +2688,53 @@
         "category": "",
         "name": "A.I. Artificial Intelligence (2001)",
         "status": "Finished",
-        "activity": {},
-        "shelf": ""
+        "activity": {
+            "2026-01-01": "V 1"
+        },
+        "shelf": "Done"
     },
     {
         "format": "Film",
         "length": "Volume",
-        "category": "Oblivion (2013)",
-        "name": "",
+        "category": "",
+        "name": "Oblivion (2013)",
         "status": "Finished",
-        "activity": {},
-        "shelf": ""
+        "activity": {
+            "2026-01-01": "V 1"
+        },
+        "shelf": "Done"
+    },
+    {
+        "format": "Film",
+        "length": "Volume",
+        "category": "",
+        "name": "Equilibrium (2002)",
+        "status": "Finished",
+        "activity": {
+            "2026-01-01": "V1"
+        },
+        "shelf": "Done"
+    },
+    {
+        "format": "Film",
+        "length": "Volume",
+        "category": "",
+        "name": "Children of Men (2006)",
+        "status": "Finished",
+        "activity": {
+            "2026-01-01": "V 1"
+        },
+        "shelf": "Done"
+    },
+    {
+        "format": "Film",
+        "length": "Volume",
+        "category": "",
+        "name": "Tomorrowland (2015)",
+        "status": "Finished",
+        "activity": {
+            "2026-01-01": "V 1"
+        },
+        "shelf": "Done"
     }
 ]
