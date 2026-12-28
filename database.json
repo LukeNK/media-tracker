@@ -2463,9 +2463,10 @@
         "status": "On-going",
         "activity": {
             "2026-09-25": "V 1",
-            "2026-10-12": "V 2"
+            "2026-10-12": "V 2",
+            "2026-12-27": "V 3"
         },
-        "shelf": "Active"
+        "shelf": ""
     },
     {
         "format": "Anime",
@@ -2649,7 +2650,9 @@
         "category": "",
         "name": "<a href=\"https://www.reddit.com/r/SkyGame/comments/ggbgg4/sky_creature_of_light_page_01/\">Sky: Creature of Light</a>",
         "status": "Finished",
-        "activity": {},
+        "activity": {
+            "2026-12-24": "Epilogue"
+        },
         "shelf": ""
     },
     {
@@ -2658,6 +2661,42 @@
         "category": "Comedy",
         "name": "Grand Blue Dreaming",
         "status": "On-going",
+        "activity": {},
+        "shelf": ""
+    },
+    {
+        "format": "Film",
+        "length": "Series",
+        "category": "",
+        "name": "The Twilight Zone",
+        "status": "Finished",
+        "activity": {},
+        "shelf": ""
+    },
+    {
+        "format": "Anime",
+        "length": "Series",
+        "category": "",
+        "name": "The Bad Guys",
+        "status": "On-going",
+        "activity": {},
+        "shelf": ""
+    },
+    {
+        "format": "Film",
+        "length": "Volume",
+        "category": "",
+        "name": "A.I. Artificial Intelligence (2001)",
+        "status": "Finished",
+        "activity": {},
+        "shelf": ""
+    },
+    {
+        "format": "Film",
+        "length": "Volume",
+        "category": "Oblivion (2013)",
+        "name": "",
+        "status": "Finished",
         "activity": {},
         "shelf": ""
     }
