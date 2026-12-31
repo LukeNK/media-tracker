@@ -2623,7 +2623,9 @@
         "category": "",
         "name": "OMORI",
         "status": "On-going",
-        "activity": {},
+        "activity": {
+            "2026-12-31": "V 2"
+        },
         "shelf": "Active"
     },
     {
@@ -2744,6 +2746,37 @@
         "name": "Before Tomorrowland",
         "note": "",
         "status": "Finished",
+        "activity": {},
+        "shelf": ""
+    },
+    {
+        "format": "Film",
+        "length": "Volume",
+        "category": "",
+        "name": "12 Angry Men (1957)",
+        "status": "Finished",
+        "activity": {
+            "2026-01-01": "V 1"
+        },
+        "shelf": "Done"
+    },
+    {
+        "format": "Film",
+        "length": "Volume",
+        "category": "",
+        "name": "Forrest Gump (1997)",
+        "status": "Finished",
+        "activity": {
+            "2026-01-01": "V 1"
+        },
+        "shelf": "Done"
+    },
+    {
+        "format": "Manga",
+        "length": "Series",
+        "category": "",
+        "name": "Hetalia",
+        "status": "On-going",
         "activity": {},
         "shelf": ""
     }
